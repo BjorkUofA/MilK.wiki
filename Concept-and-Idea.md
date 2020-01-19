@@ -1,4 +1,4 @@
-The game will be separated into ** 3 different stages** as shown in the picture, the picture above shows an overview of the game from stage 1 to 3. 
+The game will be separated into **3 different stages** as shown in the picture, the picture above shows an overview of the game from stage 1 to 3. 
 * Stage 1 
 This stage focuses on how the mechanics work as well as an overview of what the game will be like.
 This being the tutorial stage, the player will learn that they need certain level of milk in order to fight with a specific NPC.
