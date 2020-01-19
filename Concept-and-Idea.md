@@ -9,3 +9,27 @@ The two routes involve different moral narratives. 2a features a narrative accen
 This is where player will meet the final boss. 
 The player has to utilize the ability, knowledge and skills that has been gained from Stage 1 and 2 in order to compete with the boss.
 Any guard rats that have not been killed will return to make the fight harder (require more milk).
+
+
+## Stages 
+This game takes place in a sewer setting. There is no specific era or time targeted in this game other than it taking place in modern times.
+Beginning cutscene: The game will start off with a cutscene. It will describe the events leading up to the player waking up in the dungeon.   
+### Stage 1
+This is where the protagonist wakes up. The location appears to be dark with sunlight beaming into the dungeon. 
+
+Environment : 
+- Dark 
+- Lit by beams of sunlight 
+
+### Stage 2
+In order to get to stage 2a or 2b from stage 1, the player must complete all of the scripted tutorials, as well as choose between the path for stage 2a or the path for stage 2b.
+
+Environment : 
+- Darker than stage 1 
+- The dungeon is lit up by artificial light 
+
+### Stage 3 
+The player can get to the stage 3 from either stage 2a or stage 2b. Stage 3 mainly focuses on the boss. The ease with which the player loses or wins the game depends on how much milk was collected in stage 2.
+Environment : 
+- A big room lit up with neon light 
+- Spooky vibe
